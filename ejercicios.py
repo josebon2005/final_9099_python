@@ -40,4 +40,15 @@ def suma_numeros_pares():
     print()
 suma_numeros_pares()
 
-#
+#utilizando for, escribe un programa que muestre la suma de los números impares que hay desde el 1 hasta el 30, al finalizar el programa debe mostrar por pantalla el resultado de la suma
+def suma_numeros_impares():
+    print("=" * 40)
+    print("SUMA DE NÚMEROS IMPARES DEL 1 AL 30")
+    print("=" * 40)
+    suma = 0
+    for numero in range(1, 31):
+        if numero % 2 != 0:
+            suma += numero
+    print(f"La suma de los números impares del 1 al 30 es: {suma}")
+    print()
+suma_numeros_impares()
